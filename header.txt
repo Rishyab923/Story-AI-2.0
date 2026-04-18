@@ -1,0 +1,18 @@
+HTTP/1.1 410 Gone
+Content-Type: application/json; charset=utf-8
+Content-Length: 122
+Connection: keep-alive
+Date: Wed, 08 Apr 2026 09:53:30 GMT
+ETag: W/"7a-k5eFQhSROmquQV4cAqSkj2ZyPIM"
+X-Powered-By: huggingface-moon
+X-Request-Id: Root=1-69d6259a-2469900f2390d7a369636859
+RateLimit: "pages";r=198;t=65
+RateLimit-Policy: "fixed window";"pages";q=200;w=300
+cross-origin-opener-policy: same-origin
+Referrer-Policy: strict-origin-when-cross-origin
+X-Error-Message: https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.
+X-Cache: Error from cloudfront
+Via: 1.1 f3d62788f3df70f3fa8c3dd61fd3216a.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: BLR50-P4
+X-Amz-Cf-Id: veIo1G8Z_78jLSUPE06vF_rHdNoXZcc6Mm8qL1-kxfIbsy869vZkdg==
+

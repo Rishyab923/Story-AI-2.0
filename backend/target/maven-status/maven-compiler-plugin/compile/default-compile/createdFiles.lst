@@ -1,0 +1,15 @@
+com\storyai\config\JwtInterceptor.class
+com\storyai\BackendApplication.class
+com\storyai\controller\AuthController.class
+com\storyai\repository\StoryRepository.class
+com\storyai\service\ScriptService.class
+com\storyai\model\User.class
+com\storyai\config\WebConfig.class
+com\storyai\controller\FileUploadController.class
+com\storyai\service\FileService.class
+com\storyai\controller\RevenueController.class
+com\storyai\repository\UserRepository.class
+com\storyai\controller\ScriptController.class
+com\storyai\model\Story.class
+com\storyai\config\JwtUtil.class
+com\storyai\controller\StoryController.class

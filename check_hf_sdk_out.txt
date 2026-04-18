@@ -1,0 +1,1 @@
+Error: 'InferenceClient' object has no attribute 'post'
